@@ -2219,6 +2219,18 @@
       "archived": false,
       "toolchain": "0.0.23",
       "stars_delta": 0
+    },
+    {
+      "name": "blood-instructor",
+      "slug": "Zul-Qarnain/blood-instructor",
+      "category": "ai-agents",
+      "description": "Structured extraction library for Blood agents that validates JSON replies from an OpenAI-compatible model against a schema and retries with the exact validation errors.",
+      "stars": 0,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.26",
+      "stars_delta": 0
     }
   ]
 }
